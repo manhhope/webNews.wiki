@@ -1,6 +1,9 @@
-NỘI DUNG LÀM WEBSITE
-1.	PHÚ QUANG và ĐÔ THỊ BẮC NINH
+### NỘI DUNG LÀM WEBSITE
+1.	PHÚ QUANG và ĐÔ THỊ BẮC NINH* 
+----
 Giao diện: Màu đỏ và xanh lá cây làm chủ đạo. 
+----
+
 Logo
 Tên miền: phuquang.com.vn; phuquang.com, phuquang.vn 
 Tên miền: Công ty TNHH Xây Dựng và Quản Lý Đô Thị Bắc Ninh
